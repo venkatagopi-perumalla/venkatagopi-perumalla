@@ -39,6 +39,7 @@ Three microservices on **Amazon EKS**. Infrastructure by **Terraform**, images b
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [**secure-payments-platform**](https://github.com/venkatagopi-perumalla/secure-payments-platform) | Payments API on a private AWS network with KMS encryption, approval-gated deploys and measured failure tests: 0 of 300 health checks failed during a deploy, automatic rollback of a crashing release, ~10 s of failed payments during a Multi-AZ database failover | Terraform, ECS Fargate, RDS PostgreSQL, WAF, KMS, CloudTrail, AWS Config, GitHub Actions, Trivy |
 | [**learning-tracker**](https://github.com/venkatagopi-perumalla/learning-tracker) | 3-tier app with a CI pipeline that tests, runs the real stack in Compose, smoke-tests through Nginx and publishes images to GHCR | React 19, FastAPI, PostgreSQL, Docker multi-stage, GitHub Actions |
 | [**devops-todo-api**](https://github.com/venkatagopi-perumalla/devops-todo-api) | REST API + web page + database, non-root containers with health checks, integration tests against real Postgres in CI | Flask, Gunicorn, Nginx, PostgreSQL, Docker Compose, GHCR |
 | [**Aws-kubernetes-terraform**](https://github.com/venkatagopi-perumalla/Aws-kubernetes-terraform) | VPC, security groups and an EKS cluster as separate Terraform modules | Terraform, AWS VPC, EKS |
@@ -50,7 +51,7 @@ Three microservices on **Amazon EKS**. Infrastructure by **Terraform**, images b
 
 ## 🧰 Toolbox
 
-- **Cloud:** AWS — EKS, ECS, EC2, VPC, IAM, ECR, S3, RDS, Lambda, CloudFront, CloudWatch, CloudTrail, Secrets Manager, CodePipeline
+- **Cloud:** AWS — EKS, ECS, EC2, VPC, IAM, ECR, S3, RDS, Lambda, CloudFront, CloudWatch, CloudTrail, Secrets Manager, KMS, WAF, CodePipeline
 - **Containers & orchestration:** Docker, Docker Compose, Kubernetes, Amazon EKS, Helm, kind
 - **IaC & configuration:** Terraform (modules, S3 remote state with locking), AWS CloudFormation, Ansible
 - **CI/CD & GitOps:** GitHub Actions, Jenkins (Pipeline, Multibranch, Groovy), Argo CD, Maven, SonarQube, JFrog Artifactory
